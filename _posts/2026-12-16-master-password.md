@@ -15,4 +15,4 @@ Here's the steps to remove it.
 3. Click the `-` (minus) button to remove it. 
 4. Click OK.
 
-For more information, check out the QGIS Documentation section for [Master Passwords](https://docs.qgis.org/3.44/en/docs/user_manual/auth_system/auth_overview.html#master-password){:target="_blank" rel="noopener noreferrer"}
+For more information, check out the QGIS Documentation section for [Master Passwords](https://docs.qgis.org/3.44/en/docs/user_manual/auth_system/auth_overview.html#master-password)
