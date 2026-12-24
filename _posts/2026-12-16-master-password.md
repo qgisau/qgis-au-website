@@ -10,7 +10,7 @@ Have you forgotten your Master Password or no longer need it?
 
 Here's the steps to remove it.   
 
-1. In QGIS, go to Options/Settings/Authentication.  
+1. In QGIS, go to Settings/Options/Authentication.  
 2. Click the table line with the password in it.  
 3. Click the `-` (minus) button to remove it. 
 4. Click OK.
